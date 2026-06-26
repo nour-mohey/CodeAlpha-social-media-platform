@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feed — Pulse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="sidebar-container"></div>
+    <div id="main">
+      <div class="topbar"><div class="topbar-title" id="page-title">Feed</div></div>
+      <div class="page-content">
+        <div class="compose-box">
+          <form id="create-post-form">
+            <textarea id="post-content" placeholder="What's on your mind?" maxlength="500" required></textarea>
+            <div class="compose-footer">
+              <span id="char-count" class="char-count">0/500</span>
+              <button type="submit" class="btn-primary btn-sm" id="post-btn">Post</button>
+            </div>
+          </form>
+        </div>
+        <div id="posts-feed"><p class="loading-msg">Loading feed...</p></div>
+      </div>
+    </div>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/posts.js"></script>
+  <script src="/js/feed.js"></script>
+</body>
+</html>
